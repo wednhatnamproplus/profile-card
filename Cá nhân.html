@@ -26,34 +26,32 @@
       overflow: hidden;
     }
 
-  .card {
-  background: rgba(255, 255, 255, 0.15);  
-  backdrop-filter: blur(12px);  
-  border: 2px solid rgba(255, 255, 255, 0.25);
-  border-radius: 20px;
-  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
-  padding: 30px;
-  text-align: center;
-  width: 300px;  
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
+    .card {
+      background: rgba(255, 255, 255, 0.15);  
+      backdrop-filter: blur(12px);  
+      border: 2px solid rgba(255, 255, 255, 0.25);
+      border-radius: 20px;
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+      padding: 30px;
+      text-align: center;
+      width: 300px;  
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
 
-.card:hover {
-  transform: translateY(-8px);
-  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.4);
-}
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 12px 40px rgba(0, 0, 0, 0.4);
+    }
 
-
-.card__img img {
-  width: 120px;               
-  height: 120px;
-  border-radius: 50%;
-  object-fit: cover;          
-  border: 4px solid #c77dff;  
-  margin-bottom: 10px;
-  transition: transform 0.3s;
-}
-
+    .card__img img {
+      width: 120px;               
+      height: 120px;
+      border-radius: 50%;
+      object-fit: cover;          
+      border: 4px solid #c77dff;  
+      margin-bottom: 10px;
+      transition: transform 0.3s;
+    }
 
     .card h2 {
       margin: 10px 0 5px;
@@ -138,6 +136,10 @@
       <a target="_blank" href="https://github.com/wednhatnamproplus">
         <i class="fab fa-github"></i>
       </a>
+      <!-- Link ZyPage mới được thêm vào đây -->
+      <a target="_blank" href="https://zypage.com/namtn2009" title="ZyPage">
+        <i class="fas fa-link"></i>
+      </a>
     </div>
     <a href="https://www.youtube.com/@nam_workout/videos" target="_blank" class="youtube-button">
       <i class="fab fa-youtube"></i> Sub
@@ -161,7 +163,6 @@
       ctx.strokeStyle = "rgba(255,255,255,0.95)";
       ctx.lineWidth = 1.5;
 
-     
       for (let i = 0; i < 6; i++) {
         ctx.beginPath();
         ctx.moveTo(0, 0);
